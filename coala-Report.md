@@ -4939,3 +4939,18 @@ Executing section yaml...
 
 - [apply-patches-sans-whitespace-changes.diff](https://github.com/Z-Fikar/lollypop/blob/dnm-coala-ci-auto-patched/apply-patches-sans-whitespace-changes.diff) : Output of `git --no-pager diff --ignore-all-space --ignore-blank-lines`
 - [apply-patches-with-whitespace-changes.diff](https://github.com/Z-Fikar/lollypop/blob/dnm-coala-ci-auto-patched/apply-patches-with-whitespace-changes.diff) : Output of `git --no-pager diff --exit-code`
+
+## Problems that Auto-Fixed
+
+- There are Invalid/Broken link.
+- File name doesn't follow snake naming-convention which is separating word using underscore character `_`.
+- XML can be formatted better.
+- The code doesn't comply with PEP8:
+  + Only found one blank line between top-level function.
+  + Invalid Indentation
+
+## Problems that created after Auto-Fixes
+
+- Invalid Header in Markdown, `\# Header`.
+- Line code in XML is become longer.
+- There are some links which is supposed to be like that because it is used for manipulation string.
