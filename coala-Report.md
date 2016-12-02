@@ -4937,8 +4937,8 @@ Executing section yaml...
 
 # Auto-Fixes
 
-- [apply-patches-sans-whitespace-changes.diff](https://github.com/Z-Fikar/lollypop/blob/dnm-coala-ci-auto-patched/apply-patches-sans-whitespace-changes.diff) : Output of `git --no-pager diff --ignore-all-space --ignore-blank-lines`
-- [apply-patches-with-whitespace-changes.diff](https://github.com/Z-Fikar/lollypop/blob/dnm-coala-ci-auto-patched/apply-patches-with-whitespace-changes.diff) : Output of `git --no-pager diff --exit-code`
+- [apply-patches-sans-whitespace-changes.diff](https://github.com/Z-Fikar/lollypop/blob/dnm-coala-ci-auto-patched/apply-patches-sans-whitespace-changes.diff) : Output of `- git --no-pager diff --cached --find-renames --ignore-all-space --ignore-blank-lines`
+- [apply-patches-with-whitespace-changes.diff](https://github.com/Z-Fikar/lollypop/blob/dnm-coala-ci-auto-patched/apply-patches-with-whitespace-changes.diff) : Output of `- git --no-pager diff --cached --find-renames --exit-code`
 
 ## Problems that Auto-Fixed
 
